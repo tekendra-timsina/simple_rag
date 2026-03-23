@@ -1,0 +1,40 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# ChromaDB local storage
+chroma_db/
+
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# ChromaDB local storage
+chroma_db/
+
+
+.DS_Store
+.ipynb_checkpoints/
+*.ipynb

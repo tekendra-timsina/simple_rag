@@ -1,0 +1,16 @@
+[project]
+name = "test-rag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "jupyter>=1.1.1",
+    "numpy<2.0",
+    "sentence-transformers<3.0",
+    "torch==2.2.2",
+    "chromadb>=0.4.0,<0.5.0",
+    "onnxruntime==1.17.3",
+    "streamlit>=1.35.0",
+    "redshift-connector>=2.0.0",
+]
